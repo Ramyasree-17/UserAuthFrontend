@@ -1,0 +1,48 @@
+.dashboard-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dashboard-card {
+  background: white;
+  width: 420px;
+  padding: 35px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+.dashboard-card h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.dashboard-card p {
+  margin: 8px 0;
+  font-size: 15px;
+  color: #555;
+}
+
+.dashboard-card span {
+  font-weight: 600;
+  color: #222;
+}
+
+.dashboard-card button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.dashboard-card button:hover {
+  background: #5a67d8;
+}
